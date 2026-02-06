@@ -1,0 +1,232 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Pizza Palace",
+      "email": "pizza@test.com",
+      "phone": "9876543210",
+      "address": "123 Food Street, Downtown",
+      "regNumber": "FSSAI123456789",
+      "role": "restaurant",
+      "password": "password123",
+      "verified": true,
+      "joinDate": "2026-01-01"
+    },
+    {
+      "id": "2",
+      "name": "Helping Hands NGO",
+      "email": "ngo@test.com",
+      "phone": "9000000000",
+      "address": "456 Care Lane, Uptown",
+      "regNumber": "123456789012",
+      "role": "ngo",
+      "password": "password123",
+      "verified": true,
+      "joinDate": "2026-01-05"
+    },
+    {
+      "name": "Suhir dharma",
+      "email": "s@gmail.com",
+      "phone": "1234567890",
+      "address": "full address",
+      "regNumber": "123456789012",
+      "role": "ngo",
+      "password": "1234567890",
+      "verified": true,
+      "joinDate": "2026-02-06",
+      "id": "oSjWvHK"
+    },
+    {
+      "name": "Suhir dharma",
+      "email": "suhir@gmail.com",
+      "phone": "1234567890",
+      "address": "chennai",
+      "regNumber": "FSSAI-123456",
+      "role": "restaurant",
+      "password": "Suhir@426",
+      "verified": true,
+      "joinDate": "2026-02-06",
+      "id": "MZsTUoa"
+    },
+    {
+      "id": "user_1770366396211_yb6gjust9",
+      "name": "suhi",
+      "email": "dharmasuhir@gmail.com",
+      "phone": "9080034067",
+      "address": "chennai",
+      "regNumber": "123456789012",
+      "role": "ngo",
+      "password": "Suhir@426",
+      "verified": true,
+      "joinDate": "2026-02-06"
+    },
+    {
+      "id": "user_1770366513234_ktzgvrna1",
+      "name": "Suhir dharma",
+      "email": "dharmasuhir1@gmail.com",
+      "phone": "9080034067",
+      "address": "chennai",
+      "regNumber": "FSSAI-123456",
+      "role": "restaurant",
+      "password": "Suhir@426",
+      "verified": true,
+      "joinDate": "2026-02-06"
+    },
+    {
+      "id": "user_1770369564668_11i69mxud",
+      "name": "suhi",
+      "email": "varshu@gmmail.com",
+      "phone": "9080034067",
+      "address": "12345",
+      "regNumber": "FSSAI-123456",
+      "role": "restaurant",
+      "password": "Suhir@426",
+      "verified": true,
+      "joinDate": "2026-02-06"
+    },
+    {
+      "id": "user_1770369666782_a6j23zjj5",
+      "name": "Suhir",
+      "email": "suhir123@gmail.com",
+      "phone": "9080034067",
+      "address": "chennai",
+      "regNumber": "FSSAI-123456",
+      "role": "restaurant",
+      "password": "Suhir@426",
+      "verified": true,
+      "joinDate": "2026-02-06"
+    },
+    {
+      "id": "user_1770369888115_2j9xdp298",
+      "name": "suuhii",
+      "email": "123@gmail.com",
+      "phone": "9080034067",
+      "address": "chennai",
+      "regNumber": "123456789012",
+      "role": "ngo",
+      "password": "Suhir@426",
+      "verified": true,
+      "joinDate": "2026-02-06"
+    }
+  ],
+  "donations": [
+    {
+      "id": "101",
+      "foodType": "Fresh Veggie Pizzas",
+      "quantity": 10,
+      "expiryTime": "2026-02-06T22:00",
+      "location": "123 Food Street, Downtown",
+      "status": "pending_pickup",
+      "restaurantId": "1",
+      "restaurantName": "Pizza Palace",
+      "createdAt": "2026-02-06T10:00:00Z"
+    },
+    {
+      "foodType": "rice",
+      "quantity": 23,
+      "expiryTime": "2026-02-06T10:57",
+      "location": "chennai",
+      "status": "completed",
+      "restaurantId": "MZsTUoa",
+      "restaurantName": "Suhir dharma",
+      "createdAt": "2026-02-06T05:27:51.047Z",
+      "id": "SneEa2e"
+    },
+    {
+      "foodType": "rice",
+      "quantity": 12,
+      "expiryTime": "2026-03-22T13:59",
+      "location": "chennai",
+      "status": "available",
+      "restaurantId": "user_1770366513234_ktzgvrna1",
+      "restaurantName": "Suhir dharma",
+      "createdAt": "2026-02-06T08:29:37.244Z",
+      "id": "donation_1770366577244_r30fgfmix"
+    },
+    {
+      "foodType": "rice",
+      "quantity": 12,
+      "expiryTime": "2026-02-08T14:00",
+      "location": "chennai",
+      "status": "available",
+      "restaurantId": "user_1770366513234_ktzgvrna1",
+      "restaurantName": "Suhir dharma",
+      "createdAt": "2026-02-06T08:30:06.801Z",
+      "id": "donation_1770366606801_dz9k62zh1"
+    },
+    {
+      "foodType": "rice",
+      "quantity": 12,
+      "expiryTime": "2026-03-07T14:51",
+      "location": "chennai",
+      "status": "available",
+      "restaurantId": "user_1770369666782_a6j23zjj5",
+      "restaurantName": "Suhir",
+      "createdAt": "2026-02-06T09:21:59.384Z",
+      "id": "donation_1770369719384_pe3s2kcv3"
+    },
+    {
+      "foodType": "rice",
+      "quantity": 12,
+      "expiryTime": "2026-02-06T14:56",
+      "location": "chennai",
+      "status": "available",
+      "restaurantId": "user_1770369666782_a6j23zjj5",
+      "restaurantName": "Suhir",
+      "createdAt": "2026-02-06T09:26:07.371Z",
+      "id": "donation_1770369967371_ixhjclkxj"
+    },
+    {
+      "foodType": "sdfg",
+      "quantity": 12,
+      "expiryTime": "2026-02-06T15:39",
+      "location": "chennai",
+      "status": "available",
+      "restaurantId": "user_1770369666782_a6j23zjj5",
+      "restaurantName": "Suhir",
+      "createdAt": "2026-02-06T10:09:05.885Z",
+      "id": "donation_1770372545885_465jr8rkk"
+    }
+  ],
+  "pickup_requests": [
+    {
+      "donationId": "101",
+      "donation": {
+        "id": "101",
+        "foodType": "Fresh Veggie Pizzas",
+        "quantity": 10,
+        "expiryTime": "2026-02-06T22:00",
+        "location": "123 Food Street, Downtown",
+        "status": "available",
+        "restaurantId": "1",
+        "restaurantName": "Pizza Palace",
+        "createdAt": "2026-02-06T10:00:00Z"
+      },
+      "ngoId": "oSjWvHK",
+      "ngoName": "Suhir dharma",
+      "status": "pending",
+      "requestedAt": "2026-02-06T05:03:51.169Z",
+      "id": 1
+    },
+    {
+      "donationId": "SneEa2e",
+      "donation": {
+        "foodType": "rice",
+        "quantity": 23,
+        "expiryTime": "2026-02-06T10:57",
+        "location": "chennai",
+        "status": "available",
+        "restaurantId": "MZsTUoa",
+        "restaurantName": "Suhir dharma",
+        "createdAt": "2026-02-06T05:27:51.047Z",
+        "id": "SneEa2e"
+      },
+      "ngoId": "user_1770366396211_yb6gjust9",
+      "ngoName": "suhi",
+      "status": "completed",
+      "requestedAt": "2026-02-06T08:27:07.042Z",
+      "id": "request_1770366427042_7rhnfv1rp",
+      "completedAt": "2026-02-06T10:10:20.500Z"
+    }
+  ]
+}
